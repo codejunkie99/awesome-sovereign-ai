@@ -1,6 +1,6 @@
 # awesome-sovereign-ai
 
-> back up open models, run them offline, and read the research on how refusal works. every link checked live on 2026-12-11 20:03 IST.
+> back up open models, run them offline, and read the research on how refusal works.
 
 **What is inside:** 6 model mirrors / P2P networks, 18 abliteration and uncensoring tools (+2 research/eval repos), 19 arXiv papers, 6 technical writeups, 8 local inference tools.
 
